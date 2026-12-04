@@ -1,0 +1,12 @@
+Tugas 10. Rancangan Implementasi Perangkat Lunak
+NutriCare – Aplikasi Perhitungan dan Monitoring Status Gizi Berbasis Mobile.
+Mata Kuliah : Rekayasa Perangkat Lunak
+Kelas : R7P
+Link Google Drive :
+https://drive.google.com/drive/folders/1DmUTbh7Ku9zPvm
+Aq9uiZ01ePjQ4sdohX?usp=sharing
+Kelompok 2
+1. Rahmawan Elvando NPM : 202343501297
+2. Intan Ayuningtyas NPM : 202343501299
+3. Diyo prayogo widodo NPM : 202443570081
+4. Kevin Wijaya NPM : 202443570087
