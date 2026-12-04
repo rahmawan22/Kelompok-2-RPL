@@ -1,0 +1,11 @@
+Tugas 11. GitHub Project
+NutriCare – Aplikasi Perhitungan dan Monitoring Status Gizi Berbasis Mobile.
+Mata Kuliah : Rekayasa Perangkat Lunak
+Kelas : R7P
+Link GitHub :
+https://github.com/rahmawan22/Kelompok-2-RPL.git
+Kelompok 2
+1. Rahmawan Elvando NPM : 202343501297
+2. Intan Ayuningtyas NPM : 202343501299
+3. Diyo prayogo widodo NPM : 202443570081
+4. Kevin Wijaya NPM : 202443570087
