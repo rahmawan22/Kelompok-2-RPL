@@ -1,0 +1,157 @@
+<mxfile host="Electron">
+  <diagram name="Halaman-1" id="jKRACj0eqnPVY0-ofmfD">
+    <mxGraphModel dx="1488" dy="992" grid="1" gridSize="8" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="light-dark(#FFFFFF,#121212)" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-43" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=default;" value="" vertex="1">
+          <mxGeometry height="800" width="1328" x="124" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;verticalAlign=top;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b style=&quot;&quot;&gt;Android Device &lt;/b&gt;(Hardware Node)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="664" width="1000" x="152" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;verticalAlign=top;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;Android OS (Runtime Environment, API Level 26+)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="592" width="864" x="248" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="520" width="728" x="344" y="192" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;fillColor=none;" value="&lt;b&gt;&lt;font style=&quot;font-size: 22px;&quot;&gt;NutriCare&lt;/font&gt;&lt;/b&gt;&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;NutriCare&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;App&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;(Client App)&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="208" width="120" x="360" y="224" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;verticalAlign=top;fontSize=13;" value="UI Layer &amp;amp; Navigation" vertex="1">
+          <mxGeometry height="96" width="520" x="504" y="208" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-41" edge="1" parent="1" source="zLnk60Lhm4Wh1649WEvd-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zLnk60Lhm4Wh1649WEvd-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=13;" value="Activities" vertex="1">
+          <mxGeometry height="60" width="120" x="528" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-39" edge="1" parent="1" source="zLnk60Lhm4Wh1649WEvd-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.83;entryY=0.011;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zLnk60Lhm4Wh1649WEvd-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=13;" value="Custom Views" vertex="1">
+          <mxGeometry height="60" width="120" x="880" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-38" edge="1" parent="1" source="zLnk60Lhm4Wh1649WEvd-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zLnk60Lhm4Wh1649WEvd-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-40" edge="1" parent="1" source="zLnk60Lhm4Wh1649WEvd-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zLnk60Lhm4Wh1649WEvd-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=13;" value="Fragments" vertex="1">
+          <mxGeometry height="60" width="120" x="704" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-23" edge="1" parent="1" source="zLnk60Lhm4Wh1649WEvd-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zLnk60Lhm4Wh1649WEvd-13">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="552" y="452" />
+              <mxPoint x="524" y="452" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-37" edge="1" parent="1" source="zLnk60Lhm4Wh1649WEvd-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.011;entryY=0.418;entryDx=0;entryDy=0;labelPadding=0 4;startArrow=classic;startFill=1;labelBackgroundColor=none;fontSize=13;" target="zLnk60Lhm4Wh1649WEvd-35" value="Local Notification&lt;div&gt;Trigger&lt;/div&gt;">
+          <mxGeometry relative="1" x="0.5" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;verticalAlign=top;fontSize=13;" value="Business Logic &amp;amp; ViewModel" vertex="1">
+          <mxGeometry height="96" width="520" x="504" y="328" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=13;" value="Harris-Benedict&lt;div&gt;Caslculator&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="528" y="352" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=13;" value="Data Controller" vertex="1">
+          <mxGeometry height="60" width="120" x="880" y="352" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=13;" value="BMI Engine" vertex="1">
+          <mxGeometry height="60" width="120" x="704" y="352" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-24" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.185;entryY=1.001;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zLnk60Lhm4Wh1649WEvd-9">
+          <mxGeometry relative="1" x="-0.2691" as="geometry">
+            <mxPoint x="600" y="480" as="sourcePoint" />
+            <mxPoint x="635.1919191919192" y="424" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-25" edge="1" parent="1" source="zLnk60Lhm4Wh1649WEvd-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.437;entryY=0.98;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zLnk60Lhm4Wh1649WEvd-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="580.13" y="464" />
+              <mxPoint x="580.13" y="464" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;verticalAlign=top;fontSize=13;" value="Local Storage" vertex="1">
+          <mxGeometry height="208" width="312" x="368" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;verticalAlign=top;" value="Background Services" vertex="1">
+          <mxGeometry height="208" width="312" x="736" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=13;" value="JSON Storage" vertex="1">
+          <mxGeometry height="36" width="120" x="384" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-26" edge="1" parent="1" source="zLnk60Lhm4Wh1649WEvd-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.247;entryY=1.001;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;startArrow=classic;startFill=1;" target="zLnk60Lhm4Wh1649WEvd-9">
+          <mxGeometry relative="1" x="-0.0523" as="geometry">
+            <mxPoint x="504" y="546" as="sourcePoint" />
+            <mxPoint x="654.1863354037267" y="432" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-29" edge="1" parent="1" source="zLnk60Lhm4Wh1649WEvd-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zLnk60Lhm4Wh1649WEvd-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-30" connectable="0" parent="zLnk60Lhm4Wh1649WEvd-29" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelPadding;labelPadding=0 4;labelBackgroundColor=none;fontSize=13;" value="Read&amp;nbsp; &amp;nbsp; Write" vertex="1">
+          <mxGeometry relative="1" x="-0.1914" y="1" as="geometry">
+            <mxPoint x="-5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=13;" value="SharedPreferences" vertex="1">
+          <mxGeometry height="36" width="120" x="384" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;verticalAlign=top;fontSize=13;" value="BroadcastReceiver" vertex="1">
+          <mxGeometry height="68" width="264" x="760" y="608" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-20" edge="1" parent="1" source="zLnk60Lhm4Wh1649WEvd-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelPadding=0 4;verticalAlign=bottom;labelBackgroundColor=none;fontSize=13;" target="zLnk60Lhm4Wh1649WEvd-18" value="Schedule">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=13;" value="AlarmManager" vertex="1">
+          <mxGeometry height="44" width="120" x="760" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=13;" value="ReminderReceiver" vertex="1">
+          <mxGeometry height="36" width="232" x="776" y="632" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-21" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;fontSize=13;" value="Profile" vertex="1">
+          <mxGeometry height="30" width="120" x="536" y="646" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-22" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fontSize=13;" value="RIWAYAT_LIST" vertex="1">
+          <mxGeometry height="54" width="120" x="536" y="572" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-31" edge="1" parent="1" source="zLnk60Lhm4Wh1649WEvd-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=-7.5;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zLnk60Lhm4Wh1649WEvd-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-32" edge="1" parent="1" source="zLnk60Lhm4Wh1649WEvd-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.001;entryY=0.416;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="zLnk60Lhm4Wh1649WEvd-21">
+          <mxGeometry relative="1" x="0.026" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-33" edge="1" parent="1" source="zLnk60Lhm4Wh1649WEvd-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;labelPadding=0 4;exitX=1.002;exitY=0.803;exitDx=0;exitDy=0;verticalAlign=bottom;labelBackgroundColor=default;fontSize=13;" target="zLnk60Lhm4Wh1649WEvd-17" value="Memicu Notification">
+          <mxGeometry relative="1" x="-0.0152" y="-2" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1152" y="650" />
+              <mxPoint x="1016" y="650" />
+              <mxPoint x="1016" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="324" width="136" x="1280" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="1288" y="372" as="geometry" />
+        </mxCell>
+        <mxCell id="zLnk60Lhm4Wh1649WEvd-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;strokeColor=none;fillColor=none;" value="&lt;b&gt;&lt;font style=&quot;font-size: 27px;&quot;&gt;DEPLOYMENT DIAGRAM: NUTRICARE ANDROID APPLICATION&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="1328" x="120" y="32" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
